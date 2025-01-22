@@ -141,6 +141,7 @@ body {
     margin-bottom: 50px;
   }
   
+  
   .left-content {
     flex: 1;
     max-width: 80%;
@@ -187,6 +188,9 @@ body {
    
 
   }
+  
+  
+  
   .comparison-section {
     padding: 2rem;
     margin-bottom: 50px;
@@ -1442,6 +1446,8 @@ footer p{
     
   }
 }
+
+
 
 
 
